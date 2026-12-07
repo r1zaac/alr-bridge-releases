@@ -167,6 +167,13 @@ Switch on **Open from the PC** on the phone (see *Extras* above). A locked phone
 
 </details>
 
+**Still stuck, or found a bug?** [Open an issue](https://github.com/r1zaac/alr-bridge-releases/issues/new) (you
+need a free GitHub account). Say what happened, your phone model and Android version, your Windows version, and the
+ALR Bridge version (shown next to *What's new*).
+
+> **Issues are public: anyone can read them.** Don't include personal messages, names, phone numbers, or screenshots
+> that show them.
+
 ## Uninstall
 
 - **Phone:** uninstall ALR Bridge like any other app.
